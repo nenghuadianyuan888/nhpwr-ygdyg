@@ -2,21 +2,31 @@
  "full_indexnow_at": "2026-12-27 11:18:38 +0800",
  "full_indexnow_count": 121,
  "last_run": {
-  "at": "2026-12-27 11:18:38 +0800",
+  "at": "2026-12-27 11:23:17 +0800",
   "site": "ygdyg",
   "host": "ygdyg.nhpwr.com",
-  "url_count": 121,
-  "indexnow_full": [
+  "url_count": 131,
+  "bing_sitemap_ping": [
    {
-    "endpoint": "https://api.indexnow.org/indexnow",
-    "status": 202,
-    "body": ""
+    "sitemap": "https://ygdyg.nhpwr.com/sitemap.xml",
+    "status": 410
    },
    {
-    "endpoint": "https://www.bing.com/indexnow",
-    "status": 202,
-    "body": ""
+    "sitemap": "https://ygdyg.nhpwr.com/sitemap-en.xml",
+    "status": 410
+   }
+  ],
+  "google_sitemap_ping": [
+   {
+    "sitemap": "https://ygdyg.nhpwr.com/sitemap.xml",
+    "status": 404
+   },
+   {
+    "sitemap": "https://ygdyg.nhpwr.com/sitemap-en.xml",
+    "status": 404
    }
   ]
- }
+ },
+ "bing_sitemap_ping_at": "2026-12-27 11:23:18 +0800",
+ "google_sitemap_ping_at": "2026-12-27 11:23:18 +0800"
 }
