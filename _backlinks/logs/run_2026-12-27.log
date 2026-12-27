@@ -1,2 +1,7 @@
-[backlinks] submitting terralink TerraLink
-[backlinks] terralink {"status": "published", "url": "https://rjcwild.xyz/sites/ygdyg.nhpwr.com", "http": 200, "detail": "listing verified", "attempts": 1, "at": "2026-12-27T12:07:14+08:00", "name": "TerraLink"}
+[backlinks] try meweblink MeWebLink
+[backlinks] meweblink {"status": "failed", "http": 422, "url": "https://meweblink.com/submit/", "detail": "Please check your submission Please take a moment to review the form, then try again.", "attempts": 1, "at": "2026-12-27T13:14:58+08:00", "name": "MeWebLink"}
+[backlinks] try chipjourney ChipJourney
+[backlinks] chipjourney {"status": "submitted", "http": 200, "url": "https://chipjourney.com/directory/submit/?received=1", "detail": "Submit Your Website for Free | ChipJourney Directory Skip to content Chip Journey Menu ☰ Directory Explore Our story Submit website ↗ ← Back to the directory SHARE A USEFUL WEBSITE Submit your website. For free. No membership, payment or mandatory badge placement. Every submissio", "attempts": 1, "at": "2026-12-27T13:15:04+08:00", "name": "ChipJourney"}
+[backlinks] try zearches Zearches
+[backlinks] zearches {"status": "awaiting_email", "http": 200, "url": "https://zearches.com/booking.php", "detail": "已提交表单并发送邮箱验证码，Zearches 需在 booking.php 验证邮箱并选档期后才会发布；请查收 18766446695@163.com 邮件完成验证", "attempts": 1, "at": "2026-12-27T13:15:14+08:00", "name": "Zearches"}
+[backlinks] run finished: delivered=2 attempted=3 remaining=94
