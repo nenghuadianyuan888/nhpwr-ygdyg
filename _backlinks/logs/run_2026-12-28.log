@@ -1,0 +1,17 @@
+[backlinks] try greylinker Grey Linker
+[backlinks] greylinker {"status": "failed", "http": 200, "url": "http://www.greylinker.com/submit.php", "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise Free Seo Link Directory ~ Submit Link Search Sponsored links Listing Pricing Featured links - Recommended -", "attempts": 2, "at": "2026-12-28T16:50:32+08:00", "name": "Grey Linker"}
+[backlinks] try prolink Pro Link Directory
+[backlinks] prolink {"status": "failed", "http": 200, "url": "https://www.prolinkdirectory.com/submit.php", "detail": "未识别到成功提示: Submit Link - ProLinkDirectory Free Directory | Submit Link | Submit Article | Remove Link | Latest Articles | Contact Us Free Directory » Submit Link Also submit to linkdirectory.com: Listing Type LIFETIME featured link", "attempts": 2, "at": "2026-12-28T16:50:34+08:00", "name": "Pro Link Directory"}
+[backlinks] try yellowlinker Yellow Linker
+[backlinks] yellowlinker {"status": "failed", "http": 200, "url": "http://www.yellowlinker.com/submit.php", "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise YellowLinker - Free Link Directory ~ Submit Link Search Links Listing Pricing Featured links - Recommended ", "attempts": 2, "at": "2026-12-28T16:50:37+08:00", "name": "Yellow Linker"}
+[backlinks] try ilink iLink Directory
+[backlinks] ilink {"status": "skipped", "detail": "仅见付费/特殊链接类型，未匹配免费档", "attempts": 1, "at": "2026-12-28T16:50:39+08:00", "name": "iLink Directory"}
+[backlinks] try qualitylinks Quality Links Dir
+[backlinks] qualitylinks {"status": "skipped", "detail": "仅见付费/特殊链接类型，未匹配免费档", "attempts": 1, "at": "2026-12-28T16:50:41+08:00", "name": "Quality Links Dir"}
+[backlinks] try elitedir Elite Dir
+[backlinks] elitedir {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-28T16:50:45+08:00", "name": "Elite Dir"}
+[backlinks] try ayroo Ayroo
+[backlinks] ayroo {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-28T16:50:48+08:00", "name": "Ayroo"}
+[backlinks] try acedir Ace Dir
+[backlinks] acedir {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-28T16:50:52+08:00", "name": "Ace Dir"}
+[backlinks] run finished: delivered=0 attempted=8 remaining=64
