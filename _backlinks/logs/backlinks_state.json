@@ -1,47 +1,47 @@
 {
-  "updated_at": "2026-12-28T16:50:52+08:00",
+  "updated_at": "2026-12-29T16:49:51+08:00",
   "last_run": {
-    "at": "2026-12-28T16:50:31+08:00",
+    "at": "2026-12-29T16:49:30+08:00",
     "processed": [
       {
-        "key": "greylinker",
-        "status": "failed",
-        "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise Free Seo Link Directory ~ Submit Link"
+        "key": "primelinks",
+        "status": "skipped",
+        "detail": "页面含验证码/Cloudflare 防护，跳过"
       },
       {
-        "key": "prolink",
-        "status": "failed",
-        "detail": "未识别到成功提示: Submit Link - ProLinkDirectory Free Directory | Submit Link | Submit Article | Remove Link | Latest Articles | Contact Us Free Directory » Submit Link"
-      },
-      {
-        "key": "yellowlinker",
-        "status": "failed",
-        "detail": "未识别到成功提示: Free Seo Link Directory - Submit Link Home Add Site New Sites Top Sites Rules Sitemap Contact About us Advertise YellowLinker - Free Link Directory ~ "
-      },
-      {
-        "key": "ilink",
+        "key": "apexdir",
         "status": "skipped",
         "detail": "仅见付费/特殊链接类型，未匹配免费档"
       },
       {
-        "key": "qualitylinks",
+        "key": "bh_a2place_com",
         "status": "skipped",
-        "detail": "仅见付费/特殊链接类型，未匹配免费档"
+        "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "elitedir",
+        "key": "bh_reliancedir_com",
         "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
+        "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "ayroo",
+        "key": "bh_linkforce_info",
         "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
+        "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "acedir",
+        "key": "bh_seooptimizationdirectory_com",
         "status": "skipped",
-        "detail": "页面含验证码/Cloudflare 防护，跳过"
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_rakcha_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
+      },
+      {
+        "key": "bh_worldsiteindex_com",
+        "status": "skipped",
+        "detail": "未发现含 URL 字段的免登录表单"
       }
     ]
   },
@@ -406,6 +406,62 @@
       "attempts": 1,
       "at": "2026-12-28T16:50:52+08:00",
       "name": "Ace Dir"
+    },
+    "primelinks": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-29T16:49:31+08:00",
+      "name": "Prime Links Directory"
+    },
+    "apexdir": {
+      "status": "skipped",
+      "detail": "仅见付费/特殊链接类型，未匹配免费档",
+      "attempts": 1,
+      "at": "2026-12-29T16:49:33+08:00",
+      "name": "Apex Dir"
+    },
+    "bh_a2place_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-29T16:49:36+08:00",
+      "name": "a2place.com"
+    },
+    "bh_reliancedir_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-29T16:49:42+08:00",
+      "name": "reliancedir.com"
+    },
+    "bh_linkforce_info": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-29T16:49:45+08:00",
+      "name": "linkforce.info"
+    },
+    "bh_seooptimizationdirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-29T16:49:47+08:00",
+      "name": "seooptimizationdirectory.com"
+    },
+    "bh_rakcha_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-29T16:49:49+08:00",
+      "name": "rakcha.com"
+    },
+    "bh_worldsiteindex_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-29T16:49:51+08:00",
+      "name": "worldsiteindex.com"
     }
   }
 }
