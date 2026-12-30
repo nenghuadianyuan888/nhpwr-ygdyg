@@ -2,10 +2,10 @@
  "full_indexnow_at": "2026-12-27 11:18:38 +0800",
  "full_indexnow_count": 121,
  "last_run": {
-  "at": "2026-12-30 09:12:36 +0800",
+  "at": "2026-12-30 14:49:15 +0800",
   "site": "ygdyg",
   "host": "ygdyg.nhpwr.com",
-  "url_count": 152,
+  "url_count": 162,
   "bing_sitemap_ping": [
    {
     "sitemap": "https://ygdyg.nhpwr.com/sitemap.xml",
@@ -27,6 +27,6 @@
    }
   ]
  },
- "bing_sitemap_ping_at": "2026-12-30 09:12:36 +0800",
- "google_sitemap_ping_at": "2026-12-30 09:12:36 +0800"
+ "bing_sitemap_ping_at": "2026-12-30 14:49:15 +0800",
+ "google_sitemap_ping_at": "2026-12-30 14:49:15 +0800"
 }
