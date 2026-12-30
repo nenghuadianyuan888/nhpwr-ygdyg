@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-29T16:49:51+08:00",
+  "updated_at": "2026-12-30T16:37:25+08:00",
   "last_run": {
-    "at": "2026-12-29T16:49:30+08:00",
+    "at": "2026-12-30T16:37:06+08:00",
     "processed": [
       {
-        "key": "primelinks",
+        "key": "bh_pr3plus_com",
         "status": "skipped",
         "detail": "页面含验证码/Cloudflare 防护，跳过"
       },
       {
-        "key": "apexdir",
-        "status": "skipped",
-        "detail": "仅见付费/特殊链接类型，未匹配免费档"
-      },
-      {
-        "key": "bh_a2place_com",
+        "key": "bh_thefreewebsitedirectory_co_uk",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "bh_reliancedir_com",
+        "key": "bh_linkcentre_com",
+        "status": "skipped",
+        "detail": "未能映射标题字段"
+      },
+      {
+        "key": "bh_jayde_com",
+        "status": "skipped",
+        "detail": "页面含验证码/Cloudflare 防护，跳过"
+      },
+      {
+        "key": "bh_mediafiredirectlink_com",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "bh_linkforce_info",
+        "key": "bh_suggest_link_net",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "bh_seooptimizationdirectory_com",
+        "key": "bh_monsterlinkdirectory_com",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       },
       {
-        "key": "bh_rakcha_com",
-        "status": "skipped",
-        "detail": "未发现含 URL 字段的免登录表单"
-      },
-      {
-        "key": "bh_worldsiteindex_com",
+        "key": "bh_activdirectory_net",
         "status": "skipped",
         "detail": "未发现含 URL 字段的免登录表单"
       }
@@ -462,6 +462,62 @@
       "attempts": 1,
       "at": "2026-12-29T16:49:51+08:00",
       "name": "worldsiteindex.com"
+    },
+    "bh_pr3plus_com": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-30T16:37:10+08:00",
+      "name": "pr3plus.com"
+    },
+    "bh_thefreewebsitedirectory_co_uk": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-30T16:37:13+08:00",
+      "name": "thefreewebsitedirectory.co.uk"
+    },
+    "bh_linkcentre_com": {
+      "status": "skipped",
+      "detail": "未能映射标题字段",
+      "attempts": 1,
+      "at": "2026-12-30T16:37:15+08:00",
+      "name": "linkcentre.com"
+    },
+    "bh_jayde_com": {
+      "status": "skipped",
+      "detail": "页面含验证码/Cloudflare 防护，跳过",
+      "attempts": 1,
+      "at": "2026-12-30T16:37:17+08:00",
+      "name": "jayde.com"
+    },
+    "bh_mediafiredirectlink_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-30T16:37:19+08:00",
+      "name": "mediafiredirectlink.com"
+    },
+    "bh_suggest_link_net": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-30T16:37:21+08:00",
+      "name": "suggest-link.net"
+    },
+    "bh_monsterlinkdirectory_com": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-30T16:37:23+08:00",
+      "name": "monsterlinkdirectory.com"
+    },
+    "bh_activdirectory_net": {
+      "status": "skipped",
+      "detail": "未发现含 URL 字段的免登录表单",
+      "attempts": 1,
+      "at": "2026-12-30T16:37:25+08:00",
+      "name": "activdirectory.net"
     }
   }
 }
