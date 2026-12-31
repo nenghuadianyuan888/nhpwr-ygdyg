@@ -15,3 +15,158 @@
 [backlinks] try bh_rdirectory_net rdirectory.net
 [backlinks] bh_rdirectory_net {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:56+08:00", "name": "rdirectory.net"}
 [backlinks] run finished: delivered=0 attempted=8 remaining=42
+[backlinks] try bh_myseodirectory_info myseodirectory.info
+[backlinks] bh_myseodirectory_info {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 2, "at": "2026-12-31T21:43:52+08:00", "name": "myseodirectory.info"}
+[backlinks] try bh_viesearch_com viesearch.com
+[backlinks] bh_viesearch_com {"status": "submitted", "http": 200, "url": "https://viesearch.com/submit", "detail": "自动填表提交成功: {\"success\":true,\"message\":\"Submission received! Redirecting to plan selection...\",\"token\":\"2d3pb\",\"redirect\":\"/2d3pb/plan\"}", "attempts": 2, "at": "2026-12-31T21:43:56+08:00", "name": "viesearch.com"}
+[backlinks] try bh_exampledir_com exampledir.com
+[backlinks] bh_exampledir_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:43:59+08:00", "name": "exampledir.com"}
+[backlinks] try bh_submitdirectory_org submitdirectory.org
+[backlinks] bh_submitdirectory_org {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:44:05+08:00", "name": "submitdirectory.org"}
+[backlinks] try bh_ezilon_com ezilon.com
+[backlinks] bh_ezilon_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:44:08+08:00", "name": "ezilon.com"}
+[backlinks] try bh_ebay_dir_com ebay-dir.com
+[backlinks] bh_ebay_dir_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:44:14+08:00", "name": "ebay-dir.com"}
+[backlinks] try bh_upsdirectory_com upsdirectory.com
+[backlinks] bh_upsdirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:44:24+08:00", "name": "upsdirectory.com"}
+[backlinks] try bh_syndirectory_com syndirectory.com
+[backlinks] bh_syndirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:44:27+08:00", "name": "syndirectory.com"}
+[backlinks] try bh_smoothdirectory_com smoothdirectory.com
+[backlinks] bh_smoothdirectory_com {"status": "failed", "http": 503, "detail": "GET HTTP 503 / 空响应", "attempts": 1, "at": "2026-12-31T21:44:33+08:00", "name": "smoothdirectory.com"}
+[backlinks] try bh_splashdirectory_com splashdirectory.com
+[backlinks] bh_splashdirectory_com {"status": "failed", "http": 503, "detail": "GET HTTP 503 / 空响应", "attempts": 1, "at": "2026-12-31T21:44:38+08:00", "name": "splashdirectory.com"}
+[backlinks] try bh_sitedirectory_biz sitedirectory.biz
+[backlinks] bh_sitedirectory_biz {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:45:42+08:00", "name": "sitedirectory.biz"}
+[backlinks] try bh_one_sublime_directory_com one-sublime-directory.com
+[backlinks] bh_one_sublime_directory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:45:44+08:00", "name": "one-sublime-directory.com"}
+[backlinks] try bh_tkdirectory_com tkdirectory.com
+[backlinks] bh_tkdirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:45:48+08:00", "name": "tkdirectory.com"}
+[backlinks] try bh_linkate_net linkate.net
+[backlinks] bh_linkate_net {"status": "failed", "http": 200, "url": "https://linkate.net/", "detail": "未识别到成功提示: Digital Business Cards, NFC & WhatsApp Stores | Linkate كيف يعمل للشركات لمن المميزات المنتجات القوالب الأسعار تواصل معنا AR Arabic English دخول ابدأ مجاناً كيف يعمل للشركات لمن المميزات المنتجات القوالب الأسعار تواصل مع", "attempts": 1, "at": "2026-12-31T21:45:57+08:00", "name": "linkate.net"}
+[backlinks] try bh_gimpsy_com gimpsy.com
+[backlinks] bh_gimpsy_com {"status": "skipped", "detail": "未能映射 URL 字段", "attempts": 1, "at": "2026-12-31T21:46:01+08:00", "name": "gimpsy.com"}
+[backlinks] try bh_afunnydir_com afunnydir.com
+[backlinks] bh_afunnydir_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:46:08+08:00", "name": "afunnydir.com"}
+[backlinks] try bh_authorizeddir_com authorizeddir.com
+[backlinks] bh_authorizeddir_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:46:14+08:00", "name": "authorizeddir.com"}
+[backlinks] try bh_exactseek_com exactseek.com
+[backlinks] bh_exactseek_com {"status": "failed", "http": 503, "detail": "GET HTTP 503 / 空响应", "attempts": 1, "at": "2026-12-31T21:46:19+08:00", "name": "exactseek.com"}
+[backlinks] try bh_linksider_com linksider.com
+[backlinks] bh_linksider_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:46:22+08:00", "name": "linksider.com"}
+[backlinks] try bh_the_free_directory_co_uk the-free-directory.co.uk
+[backlinks] bh_the_free_directory_co_uk {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:46:27+08:00", "name": "the-free-directory.co.uk"}
+[backlinks] try bh_justanotherdirectory_com justanotherdirectory.com
+[backlinks] bh_justanotherdirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:46:35+08:00", "name": "justanotherdirectory.com"}
+[backlinks] try bh_goaldir_com goaldir.com
+[backlinks] bh_goaldir_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:46:39+08:00", "name": "goaldir.com"}
+[backlinks] try bh_incrawler_com incrawler.com
+[backlinks] bh_incrawler_com {"status": "failed", "http": 503, "detail": "GET HTTP 503 / 空响应", "attempts": 1, "at": "2026-12-31T21:46:44+08:00", "name": "incrawler.com"}
+[backlinks] try bh_abstractdirectory_net abstractdirectory.net
+[backlinks] bh_abstractdirectory_net {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:46:49+08:00", "name": "abstractdirectory.net"}
+[backlinks] try bh_sitedir_net sitedir.net
+[backlinks] bh_sitedir_net {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:46:54+08:00", "name": "sitedir.net"}
+[backlinks] try bh_directorycritic_com directorycritic.com
+[backlinks] bh_directorycritic_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:46:58+08:00", "name": "directorycritic.com"}
+[backlinks] try bh_acedirectory_org acedirectory.org
+[backlinks] bh_acedirectory_org {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:47:01+08:00", "name": "acedirectory.org"}
+[backlinks] try bh_01webdirectory_com 01webdirectory.com
+[backlinks] bh_01webdirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:47:04+08:00", "name": "01webdirectory.com"}
+[backlinks] try bh_directory4_org directory4.org
+[backlinks] bh_directory4_org {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:47:10+08:00", "name": "directory4.org"}
+[backlinks] try n_brownbook_net brownbook.net
+[backlinks] n_brownbook_net {"status": "failed", "http": 200, "url": "https://www.brownbook.net/add-business", "detail": "未识别到成功提示: Brownbook - The Global Business Listing Database. Free business listings for SEO and search engine marketing Sign in / Register Add a New Business Add Add a business (step 1 of 2) You're adding a new business. (Did you c", "attempts": 1, "at": "2026-12-31T21:47:15+08:00", "name": "brownbook.net"}
+[backlinks] try n_freeprwebdirectory_com freeprwebdirectory.com
+[backlinks] n_freeprwebdirectory_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:47:18+08:00", "name": "freeprwebdirectory.com"}
+[backlinks] try n_ibegin_com ibegin.com
+[backlinks] n_ibegin_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:47:20+08:00", "name": "ibegin.com"}
+[backlinks] try n_lacartes_com lacartes.com
+[backlinks] n_lacartes_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:47:24+08:00", "name": "lacartes.com"}
+[backlinks] try n_somuch_com somuch.com
+[backlinks] n_somuch_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:47:28+08:00", "name": "somuch.com"}
+[backlinks] try n_abilogic_com abilogic.com
+[backlinks] n_abilogic_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:47:32+08:00", "name": "abilogic.com"}
+[backlinks] try n_cipinet_com cipinet.com
+[backlinks] n_cipinet_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:47:36+08:00", "name": "cipinet.com"}
+[backlinks] try n_directoryworld_net directoryworld.net
+[backlinks] n_directoryworld_net {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:47:39+08:00", "name": "directoryworld.net"}
+[backlinks] try n_directoryhunt_org directoryhunt.org
+[backlinks] n_directoryhunt_org {"status": "failed", "http": 405, "url": "https://directoryhunt.org/submit/", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T21:47:42+08:00", "name": "directoryhunt.org"}
+[backlinks] try n_directory_project_bs_com directory.project-bs.com
+[backlinks] n_directory_project_bs_com {"status": "failed", "http": 200, "url": "https://directory.project-bs.com/submit", "detail": "未识别到成功提示: Launch your product on BSDirectory | BSDirectory Skip to content bs ↗ BSDirectory . home Launches Products Categories Pricing Guides Product Hunt alternatives Sign in Submit your product ↗ BSDirectory Choose your launch ", "attempts": 1, "at": "2026-12-31T21:47:47+08:00", "name": "directory.project-bs.com"}
+[backlinks] try n_opendirs_com opendirs.com
+[backlinks] n_opendirs_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:47:51+08:00", "name": "opendirs.com"}
+[backlinks] try n_launchingdirectory_com launchingdirectory.com
+[backlinks] n_launchingdirectory_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:47:54+08:00", "name": "launchingdirectory.com"}
+[backlinks] try n_websitehunt_co websitehunt.co
+[backlinks] n_websitehunt_co {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:47:57+08:00", "name": "websitehunt.co"}
+[backlinks] try n_ithub_directory ithub.directory
+[backlinks] n_ithub_directory {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:48:02+08:00", "name": "ithub.directory"}
+[backlinks] try n_launchdirectories_com launchdirectories.com
+[backlinks] n_launchdirectories_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:48:05+08:00", "name": "launchdirectories.com"}
+[backlinks] try n_alterbase_co alterbase.co
+[backlinks] n_alterbase_co {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:48:07+08:00", "name": "alterbase.co"}
+[backlinks] try n_domain_rating_com domain-rating.com
+[backlinks] n_domain_rating_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:48:10+08:00", "name": "domain-rating.com"}
+[backlinks] try n_techindex_net techindex.net
+[backlinks] n_techindex_net {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:48:14+08:00", "name": "techindex.net"}
+[backlinks] try n_indexall_io indexall.io
+[backlinks] n_indexall_io {"status": "submitted", "http": 200, "url": "https://indexall.io/submit/", "detail": "自动填表提交成功: Submit - IndexAll index All 24,273 brands across 426 indexes Submit a brand or app Know something we're missing? Suggest it below. Submissions are reviewed before being added. Type * Brand App Name * Website Category * S", "attempts": 1, "at": "2026-12-31T21:48:20+08:00", "name": "indexall.io"}
+[backlinks] try n_hub_dailyzaps_com hub.dailyzaps.com
+[backlinks] n_hub_dailyzaps_com {"status": "failed", "http": 403, "url": "https://hub.dailyzaps.com/api/submissions", "detail": "未识别到成功提示: {\"message\":\"The request signature we calculated does not match the signature you provided. Check your AWS Secret Access Key and signing method. Consult the service documentation for details.\"}", "attempts": 1, "at": "2026-12-31T21:48:24+08:00", "name": "hub.dailyzaps.com"}
+[backlinks] try n_toolindex_net toolindex.net
+[backlinks] n_toolindex_net {"status": "skipped", "detail": "未能映射 URL 字段", "attempts": 1, "at": "2026-12-31T21:48:27+08:00", "name": "toolindex.net"}
+[backlinks] try n_backlinks_toolboxesai_com backlinks.toolboxesai.com
+[backlinks] n_backlinks_toolboxesai_com {"status": "failed", "http": 405, "url": "https://backlinks.toolboxesai.com/submit", "detail": "未识别到成功提示: ", "attempts": 1, "at": "2026-12-31T21:48:29+08:00", "name": "backlinks.toolboxesai.com"}
+[backlinks] try n_listicle_fulinlabs_com listicle.fulinlabs.com
+[backlinks] n_listicle_fulinlabs_com {"status": "failed", "http": 405, "url": "https://listicle.fulinlabs.com/submit", "detail": "提交后返回报错: Method not allowed", "attempts": 1, "at": "2026-12-31T21:48:33+08:00", "name": "listicle.fulinlabs.com"}
+[backlinks] try n_weverlabs_com weverlabs.com
+[backlinks] n_weverlabs_com {"status": "submitted", "http": 200, "url": "https://weverlabs.com/directory/submit/", "detail": "自动填表提交成功: List Your Server for Free | Wever Labs Skip to content W Wever Labs Products Agent Stack All Products Agent Store Agent Café Router Wever Watch Outcome Packs Agent Economy Data Integration Kit Tools Directory Jobs Agent ", "attempts": 1, "at": "2026-12-31T21:48:37+08:00", "name": "weverlabs.com"}
+[backlinks] try n_hau_xyz hau.xyz
+[backlinks] n_hau_xyz {"status": "failed", "http": 200, "url": "https://hau.xyz/directory/submit", "detail": "未识别到成功提示: Submit an AI model, agent skill or MCP server · Hau AI Skip to content Hau AI AI directory Home Products Directory Categories Affiliates Tools Games Log in Home / Directory / Submit Free directory listing Add an AI model", "attempts": 1, "at": "2026-12-31T21:48:43+08:00", "name": "hau.xyz"}
+[backlinks] try n_hotaibuild_com hotaibuild.com
+[backlinks] n_hotaibuild_com {"status": "failed", "http": 200, "url": "https://hotaibuild.com/login?next=/submit", "detail": "未识别到成功提示: Sign in · hotaibuild hotaibuild Directory Categories Get featured PAID About Quiet Money Directory Categories Get featured PAID About Quiet Money Sign in Sign in Submit your app hotaibuild The list your product wants to ", "attempts": 1, "at": "2026-12-31T21:48:47+08:00", "name": "hotaibuild.com"}
+[backlinks] try n_hx_std_com hx-std.com
+[backlinks] n_hx_std_com {"status": "failed", "http": 404, "url": "https://hx-std.com/submit", "detail": "未识别到成功提示: Floor Not Found | Product Tower P Product Tower TOOL DIRECTORY Useful tools, one floor at a time Search products Search View all results → Home Join Tower 404 YOU'VE REACHED AN UNLISTED FLOOR 404 · FLOOR NOT FOUND This f", "attempts": 1, "at": "2026-12-31T21:48:50+08:00", "name": "hx-std.com"}
+[backlinks] try n_whopushedthis_com whopushedthis.com
+[backlinks] n_whopushedthis_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:48:55+08:00", "name": "whopushedthis.com"}
+[backlinks] try n_toolpresence_com toolpresence.com
+[backlinks] n_toolpresence_com {"status": "submitted", "http": 200, "url": "https://toolpresence.com/submit-items/", "detail": "自动填表提交成功: Submit Your AI Tool for Free | Tool Presence Skip to content Exclusive Offers Category Best AI Tools Resources Insights Saved Tools Submit Item 0 Submit Item Home Submit Item Free Tool Submission Submit Your AI Tool Get ", "attempts": 1, "at": "2026-12-31T21:48:59+08:00", "name": "toolpresence.com"}
+[backlinks] try n_getlaunchpod_com getlaunchpod.com
+[backlinks] n_getlaunchpod_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:49:07+08:00", "name": "getlaunchpod.com"}
+[backlinks] try n_vinggle_com vinggle.com
+[backlinks] n_vinggle_com {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:49:10+08:00", "name": "vinggle.com"}
+[backlinks] try n_waildworld_com waildworld.com
+[backlinks] n_waildworld_com {"status": "failed", "http": 200, "url": "https://waildworld.com/", "detail": "提交后返回报错: Tools Tools About About Blog Blog Free tools Free tools All categories All categories AI Tools by Categories View all categories 3D Art Audio Business Chatbots Code Crypto Design Education Finance Food Fun Gaming Kids He", "attempts": 1, "at": "2026-12-31T21:49:19+08:00", "name": "waildworld.com"}
+[backlinks] try n_woodander_com woodander.com
+[backlinks] n_woodander_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:49:22+08:00", "name": "woodander.com"}
+[backlinks] try n_youmightnotneed_co youmightnotneed.co
+[backlinks] n_youmightnotneed_co {"status": "failed", "http": 200, "url": "https://youmightnotneed.co/submit", "detail": "未识别到成功提示: Submit your tool – YouMightNotNeed YouMightNotNeed Alternatives Open source Free Categories Advertise Submit Alternatives Open-source Free Categories Advertise About Ad Advertise with us · Reach an audience of profession", "attempts": 1, "at": "2026-12-31T21:49:27+08:00", "name": "youmightnotneed.co"}
+[backlinks] try n_tools_launchllama_co tools.launchllama.co
+[backlinks] n_tools_launchllama_co {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:49:30+08:00", "name": "tools.launchllama.co"}
+[backlinks] try n_jasminedirectory_com jasminedirectory.com
+[backlinks] n_jasminedirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:49:33+08:00", "name": "jasminedirectory.com"}
+[backlinks] try n_pegasusdirectory_com pegasusdirectory.com
+[backlinks] n_pegasusdirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T21:49:35+08:00", "name": "pegasusdirectory.com"}
+[backlinks] try n_webtech_tools webtech.tools
+[backlinks] n_webtech_tools {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:49:38+08:00", "name": "webtech.tools"}
+[backlinks] try n_webapps_directory webapps.directory
+[backlinks] n_webapps_directory {"status": "submitted", "http": 200, "url": "https://webapps.directory/api/submit/recu", "detail": "自动填表提交成功: Submission received — webapps.directory Submission received Thank you. We review every app and will email you the outcome. Back to webapps.directory", "attempts": 1, "at": "2026-12-31T21:49:45+08:00", "name": "webapps.directory"}
+[backlinks] try n_softwareontheweb_com softwareontheweb.com
+[backlinks] n_softwareontheweb_com {"status": "skipped", "detail": "未能映射标题字段", "attempts": 1, "at": "2026-12-31T21:49:49+08:00", "name": "softwareontheweb.com"}
+[backlinks] try n_startupslab_site startupslab.site
+[backlinks] n_startupslab_site {"status": "skipped", "detail": "页面含验证码/Cloudflare 防护，跳过", "attempts": 1, "at": "2026-12-31T21:49:52+08:00", "name": "startupslab.site"}
+[backlinks] try n_clubspite_com clubspite.com
+[backlinks] n_clubspite_com {"status": "failed", "http": 200, "url": "https://clubspite.com/submit", "detail": "未识别到成功提示: Tell your story | Club Spite Skip to content CLUB SPITE The Wall Built Articles ← The Spite Wall THE SPITE WALL Tell your story What happened? No account needed. Your story stays private until a person reviews it. Start ", "attempts": 1, "at": "2026-12-31T21:49:55+08:00", "name": "clubspite.com"}
+[backlinks] try n_soraveo_org soraveo.org
+[backlinks] n_soraveo_org {"status": "submitted", "http": 422, "url": "https://soraveo.org/submit", "detail": "自动填表提交成功: Submit a tool · Soraveo Skip to content Soraveo Browse tools + Submit a tool Submit a tool. Tell us what you’re building. Approved submissions get a free public listing with a link to your website. Check your submission ", "attempts": 1, "at": "2026-12-31T21:49:59+08:00", "name": "soraveo.org"}
+[backlinks] try n_tooltrove_net tooltrove.net
+[backlinks] n_tooltrove_net {"status": "failed", "detail": "POST 失败: No connection adapters were found for \"javascript:throw new Error('React form unexpectedly submitted.')\"", "attempts": 1, "at": "2026-12-31T21:50:02+08:00", "name": "tooltrove.net"}
+[backlinks] try n_toolmaticai_com toolmaticai.com
+[backlinks] n_toolmaticai_com {"status": "submitted", "http": 200, "url": "https://toolmaticai.com/submit", "detail": "自动填表提交成功: Submit Your AI Tool — Get Listed on ToolmaticAI | Free Directory Toolmatic AI Submit Tool Submit Your AI Tool Get your tool in front of thousands of users looking for AI solutions. 🎉 Submission received! We'll review you", "attempts": 1, "at": "2026-12-31T21:50:11+08:00", "name": "toolmaticai.com"}
+[backlinks] try n_uraitools_com uraitools.com
+[backlinks] n_uraitools_com {"status": "submitted", "http": 200, "url": "https://uraitools.com/submit", "detail": "自动填表提交成功: Submit your AI tool | UrAITools UrAITools Submit Home Categories New Tools Alternatives AI Models AI News Keywords Promote EN ▾ Sign in Submit Your AI Tool Submit your AI tool Submit for free or choose priority review. B", "attempts": 1, "at": "2026-12-31T21:50:14+08:00", "name": "uraitools.com"}
+[backlinks] try n_simplifyaitools_com simplifyaitools.com
+[backlinks] n_simplifyaitools_com {"status": "failed", "http": 404, "url": "https://simplifyaitools.com/submit-tool/#st-plans", "detail": "未识别到成功提示: Page not found - Simplify AI Tools Sponsored by Byond Boundrys Consulting - Empowering Ideas, Delivering Results → New Year Sale Up to 60% off List your AI tool: Basic 15% off Standard 25% off Premium 60% off Ends 20 Jan", "attempts": 1, "at": "2026-12-31T21:50:22+08:00", "name": "simplifyaitools.com"}
+[backlinks] try n_findtoolz_com findtoolz.com
+[backlinks] n_findtoolz_com {"status": "failed", "http": 200, "url": "https://findtoolz.com/submit-tool/", "detail": "未识别到成功提示: Submit Your AI Tool | Free Listing Request | FindToolz Skip to content Explore Tools AI Categories Compare AI Tools Free Tools Submit a Tool Explore Tools AI Categories Compare AI Tools Free Tools Submit a Tool Submit Yo", "attempts": 1, "at": "2026-12-31T21:50:27+08:00", "name": "findtoolz.com"}
+[backlinks] run finished: delivered=8 attempted=77 remaining=33
