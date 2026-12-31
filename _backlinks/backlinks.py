@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""能华能华远供电源柜站（https://ygdyg.nhpwr.com）免登录目录站外链发布器。
+"""能华能华直流远供电源站（https://zlyg.nhpwr.com）免登录目录站外链发布器。
 
 设计（复用脉冲电源站 maichongdy 已验证的免登录外链流程，并按用户要求尽量扩大目录站数量）：
   - 专用提交器 5 个：TerraLink / MeWebLink / ChipJourney / Zearches / DevElif。
@@ -34,32 +34,32 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 STATE_PATH = os.path.join(HERE, "logs", "backlinks_state.json")
 
-SITE_URL = "https://ygdyg.nhpwr.com/"
-SITE_HOST = "ygdyg.nhpwr.com"
+SITE_URL = "https://zlyg.nhpwr.com/"
+SITE_HOST = "zlyg.nhpwr.com"
 EMAIL = "18766446695@163.com"
 
-TITLE = "Nenghua Remote Power Cabinets"
+TITLE = "Nenghua DC Remote Power Supply"
 DESC = (
-    "Nenghua remote power cabinets package conversion, distribution, surge protection and thermal control in IP65/IP67 outdoor enclosures for roads, tunnels, ports and unmanned remote sites."
+    "Nenghua DC remote power supply steps 380 V mains up to a 400-1500 V DC bus and delivers power 3-20 km to cameras, ETC gantries, 5G sites and tunnels, then steps down to DC 48 V or AC 220 V."
 )
 FULL = (
-    "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd. designs and manufactures remote power cabinets and outdoor power equipment in Jinan, China. The product family includes intelligent outdoor remote power cabinets, integrated outdoor remote power cabinets, smart distribution cabinets, terminal intelligent conversion cabinets, dual-spec outdoor isolation converters and IP67 waterproof cast-aluminium power modules. Cabinets combine power conversion, distribution, surge protection, thermal control and monitoring in enclosures rated IP65 or IP67 and built for -40 to +70 degrees Celsius operation. The website explains how to choose an enclosure rating, cooling method, cable entry and monitoring interface, provides full parameter tables, and includes application notes for highways, tunnels, ports, islands and coastal sites, plus bilingual technical articles and an online inquiry form for cabinet customization and quotation."
+    "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd. designs and manufactures DC remote power supply systems in Jinan, China. A head-end power generator steps 380 V mains up to a 400-1500 V DC bus, delivers it over cable for 3-20 km to scattered loads, and remote terminals or intelligent conversion cabinets provide DC 48 V or AC 220 V at the point of use. Eleven devices across four categories cover head-end generators, modular racks, isolation converters, remote terminals, terminal conversion cabinets and outdoor power cabinets. The website explains voltage-drop and cable sizing, compares models with full parameter tables, provides a voltage-drop calculator and selection guide, and includes application notes for highways, tunnels, 5G base stations, ports, islands and security monitoring. Engineers can read bilingual technical articles, check FAQ answers and send distance, load and terminal voltage for a configuration and quotation."
 )
 FEATURES = "\n".join([
-    "Intelligent outdoor, integrated outdoor and smart distribution remote power cabinets",
-    "IP65 and IP67 enclosures for -40 to +70 degrees Celsius outdoor operation",
-    "Integrated surge protection, thermal control, distribution and monitoring",
-    "Custom cabinet drawings, cable entry, circuit count and factory test reports",
-    "Bilingual selection guides, application notes and an online inquiry form",
+    "Head-end generators, isolation converters, remote terminals and outdoor cabinets",
+    "400-1500 V DC bus over 3-20 km with voltage-drop and cable sizing guidance",
+    "Eleven models across four categories with full parameter tables",
+    "Voltage-drop calculator, selection guide and highway, tunnel and 5G application notes",
+    "Bilingual Chinese and English technical articles with an online inquiry form",
 ])
 AUDIENCE = (
-    "Highway, tunnel, port, telecom and security project contractors and maintenance teams needing weatherproof outdoor power cabinets for unmanned sites."
+    "Telecom operators, highway and tunnel integrators, security monitoring contractors and power engineers designing supplies for scattered or unmanned sites."
 )
 USE_CASE = (
-    "A project engineer states the site environment, load, number of circuits, thermal conditions and monitoring needs, compares cabinet families and IP ratings, then sends requirements for a cabinet configuration, drawing and quotation."
+    "An engineer enters the farthest distance, total load, terminal voltage and installation environment, checks voltage drop and cable size, compares head-end and terminal models, reads application notes and sends an inquiry for a configuration and quote."
 )
 DIFFERENTIATOR = (
-    "The site is dedicated to remote power cabinets and outdoor enclosures, with IP65/IP67 selection guidance, published parameter tables, customization options and bilingual application notes for unmanned outdoor sites."
+    "The site is dedicated to DC remote power supply, with voltage-drop based sizing, published parameter tables for eleven devices, a cable sizing calculator and bilingual application notes from the manufacturer."
 )
 LANGUAGES = ["English", "Chinese (Simplified)"]
 
@@ -444,7 +444,6 @@ TARGETS = [
     {"key": "d_thecompanyindex_com", "name": "thecompanyindex.com", "target": "https://thecompanyindex.com/add", "kind": "generic"},
     {"key": "d_thedevtoolsindex_com", "name": "thedevtoolsindex.com", "target": "https://thedevtoolsindex.com/submit/", "kind": "generic"},
     {"key": "d_vouchdex_com", "name": "vouchdex.com", "target": "https://vouchdex.com/", "kind": "generic"},
-    {"key": "d_websquash_com", "name": "websquash.com", "target": "https://websquash.com/", "kind": "generic"},
 ]
 
 def now_iso():
@@ -796,6 +795,7 @@ LONG_DESC = FULL
 
 URL_RE = re.compile(r"(^|_|\[)(url|website|site|site_url|siteurl|website_url|websiteurl|web|link|links|linkurl|homepage)(_|\]|$)", re.I)
 TITLE_RE = re.compile(r"(^|_|\[)(title|sitename|site_title|site_name|name|name_of_site|company|business|firm|naam|titel|nom)(_|\]|$)", re.I)
+TITLE_HINT_RE = re.compile(r"(site|website|web|business|company|tool|brand)?\s*(name|title)|name of|your name|sitename", re.I)
 DESC_RE = re.compile(r"(desc|description|omschrijving|about|message|beschreibung|opis|tagline|summary|details)", re.I)
 EMAIL_RE = re.compile(r"(email|e-mail|mail)", re.I)
 CAPTCHA_RE = re.compile(r"cf-turnstile|g-recaptcha|h-captcha|recaptcha/api|are you human|not a robot|Just a moment\.\.\.|Enable JavaScript and cookies|__cf_chl|cf-chl-|challenge-form", re.I)
@@ -972,10 +972,22 @@ def try_generic(entry, timeout=25):
             val = EMAIL
         elif e.name == "textarea" or DESC_RE.search(nm):
             val = SHORT_DESC if len(SHORT_DESC) < 200 else LONG_DESC
-        elif TITLE_RE.search(nm) or TITLE_RE.search(e.get("id") or ""):
+        elif TITLE_RE.search(nm) or TITLE_RE.search(e.get("id") or "") or TITLE_HINT_RE.search(e.get("placeholder") or ""):
             val = TITLE
         if val is not None:
             data[nm] = val
+    # 兜底：仍无标题值时，取第一个未赋值的普通文本框当标题（排除电话/邮编/地址等明显非标题字段）
+    if not any(v == TITLE for v in data.values()):
+        for e in best.find_all(["input", "textarea"]):
+            nm = e.get("name")
+            typ = (e.get("type") or "text").lower()
+            if not nm or nm in data or e.name == "textarea" or typ not in ("text", "search", ""):
+                continue
+            tag = " ".join([nm, e.get("id") or "", e.get("placeholder") or ""])
+            if re.search(r"phone|tel|fax|zip|postal|city|street|address|country|state|code|number|pass|price|budget|date|time|year|captcha|answer", tag, re.I):
+                continue
+            data[nm] = TITLE
+            break
     for sel in cat_selects:
         v = select_choice(sel)
         if v is not None:
