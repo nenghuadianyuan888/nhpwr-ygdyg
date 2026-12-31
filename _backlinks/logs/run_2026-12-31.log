@@ -1,0 +1,17 @@
+[backlinks] try bh_simple_directory_net simple-directory.net
+[backlinks] bh_simple_directory_net {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:31+08:00", "name": "simple-directory.net"}
+[backlinks] try bh_global_weblinks_com global-weblinks.com
+[backlinks] bh_global_weblinks_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:33+08:00", "name": "global-weblinks.com"}
+[backlinks] try bh_seo_friend_com seo-friend.com
+[backlinks] bh_seo_friend_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:35+08:00", "name": "seo-friend.com"}
+[backlinks] try bh_myseodirectory_info myseodirectory.info
+[backlinks] bh_myseodirectory_info {"status": "failed", "http": 403, "detail": "GET HTTP 403 / 空响应", "attempts": 1, "at": "2026-12-31T16:34:37+08:00", "name": "myseodirectory.info"}
+[backlinks] try bh_viesearch_com viesearch.com
+[backlinks] bh_viesearch_com {"status": "failed", "http": 429, "url": "https://viesearch.com/submit", "detail": "提交后返回报错: {\"success\":false,\"message\":\"An unconfirmed submission already exists for this email address. Please check your inbox for the verification link before submitting more.\"}", "attempts": 1, "at": "2026-12-31T16:34:39+08:00", "name": "viesearch.com"}
+[backlinks] try bh_freeonlinesubmitdirectory_com freeonlinesubmitdirectory.com
+[backlinks] bh_freeonlinesubmitdirectory_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:41+08:00", "name": "freeonlinesubmitdirectory.com"}
+[backlinks] try bh_bestdirectory4you_com bestdirectory4you.com
+[backlinks] bh_bestdirectory4you_com {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:55+08:00", "name": "bestdirectory4you.com"}
+[backlinks] try bh_rdirectory_net rdirectory.net
+[backlinks] bh_rdirectory_net {"status": "skipped", "detail": "未发现含 URL 字段的免登录表单", "attempts": 1, "at": "2026-12-31T16:34:56+08:00", "name": "rdirectory.net"}
+[backlinks] run finished: delivered=0 attempted=8 remaining=42
