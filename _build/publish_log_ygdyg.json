@@ -122,5 +122,36 @@
     "body": ""
    }
   ]
+ },
+ {
+  "site": "ygdyg",
+  "date": "2026-12-31",
+  "urls": [
+   "https://ygdyg.nhpwr.com/news/daily-20261231-10/",
+   "https://ygdyg.nhpwr.com/news/daily-20261231-09/",
+   "https://ygdyg.nhpwr.com/news/daily-20261231-08/",
+   "https://ygdyg.nhpwr.com/news/daily-20261231-07/",
+   "https://ygdyg.nhpwr.com/news/daily-20261231-06/",
+   "https://ygdyg.nhpwr.com/news/daily-20261231-05/",
+   "https://ygdyg.nhpwr.com/news/daily-20261231-04/",
+   "https://ygdyg.nhpwr.com/news/daily-20261231-03/",
+   "https://ygdyg.nhpwr.com/news/daily-20261231-02/",
+   "https://ygdyg.nhpwr.com/news/daily-20261231-01/",
+   "https://ygdyg.nhpwr.com/news/"
+  ],
+  "host": "ygdyg.nhpwr.com",
+  "run_at": "2026-12-31 14:48:53 +0800",
+  "results": [
+   {
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "status": 200,
+    "body": ""
+   },
+   {
+    "endpoint": "https://www.bing.com/indexnow",
+    "status": 200,
+    "body": ""
+   }
+  ]
  }
 ]
