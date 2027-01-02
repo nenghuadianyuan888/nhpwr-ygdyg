@@ -1,0 +1,90 @@
+{
+ "@context": "https://schema.org",
+ "generated_at": "2027-01-02",
+ "entity": {
+  "name": "济南能华机电设备有限公司",
+  "name_en": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+  "brand": "NH POWER",
+  "url": "https://ygdyg.nhpwr.com",
+  "address": {
+   "streetAddress": "山东省济南市高新区联合财富广场1号楼1506",
+   "addressLocality": "济南市",
+   "addressRegion": "山东省",
+   "addressCountry": "CN"
+  },
+  "telephone": "0531-68684888",
+  "email": "18766446695@163.com",
+  "founded": 2009
+ },
+ "site_role": "S8 · 能华远供电源柜站（Remote Power Cabinets & Outdoor Enclosures）",
+ "primary_keywords": [
+  "远供电源柜、户外远供电源柜",
+  "远供电源发生器",
+  "模块化远供电源",
+  "隔离电源转换器",
+  "户外隔离转换器",
+  "远距离供电终端转换器",
+  "远距离供电远端机",
+  "智能室外远供电源柜",
+  "户外一体化远供电源柜",
+  "综合智能配电远供柜",
+  "铸铝防水远供电源模块",
+  "铝壳室外远供电源模块",
+  "高速公路远距离供电设备",
+  "隧道远距离供电设备",
+  "监控远距离供电设备",
+  "通信远距离供电设备",
+  "港口远距离供电设备",
+  "无市电远距离供电设备"
+ ],
+ "product_series": [
+  "ZGY-SG",
+  "ZGY-RM",
+  "ZGY-IT",
+  "ZGY-ITB",
+  "ZGY-ATS",
+  "ZGY-RT",
+  "ZGY-OC",
+  "ZGY-OI",
+  "ZGY-PD",
+  "ZGY-M",
+  "ZGY-ML"
+ ],
+ "solution_slugs": [
+  "highway-etc",
+  "tunnel",
+  "video-surveillance",
+  "communication-base-station",
+  "port",
+  "island-border"
+ ],
+ "answer_blocks": [
+  {
+   "question": "远供电源柜有哪些类型？",
+   "answer": "常见有智能室外远供电源柜、户外一体化远供电源柜、综合智能配电远供柜、终端智能电源转换柜，以及户外双规格隔离转换器和 IP67 防水电源模块。"
+  },
+  {
+   "question": "户外远供电源柜防护等级怎么选？",
+   "answer": "柜体通常 IP65 防喷水，模块可选 IP67 防短时浸水；海边、隧道洞口和沙尘环境还需考虑防腐、防凝露与温控。"
+  },
+  {
+   "question": "远供电源柜需要配空调吗？",
+   "answer": "不一定。低损耗自然冷却加合理风道可满足多数场景；环境温度高、密闭安装或大功率集中时再选风扇或空调。"
+  },
+  {
+   "question": "远供电源柜可以非标定制吗？",
+   "answer": "可以。按安装方式（落地、壁挂、抱杆）、进出线方向、回路数量、温控方式、盐雾等级与监控接口定制，提供柜体图纸与出厂测试报告。"
+  }
+ ],
+ "citability": {
+  "license": "Public product information; attribution to Jinan Nenghua / NH POWER required",
+  "contact": "18766446695@163.com"
+ },
+ "indexes": {
+  "site_index": "https://ygdyg.nhpwr.com/ai/site-index.json",
+  "products": "https://ygdyg.nhpwr.com/ai/products.json",
+  "faq": "https://ygdyg.nhpwr.com/ai/faq.json",
+  "articles": "https://ygdyg.nhpwr.com/ai/articles.json",
+  "llms": "https://ygdyg.nhpwr.com/llms.txt"
+ }
+}

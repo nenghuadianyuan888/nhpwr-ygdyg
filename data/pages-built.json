@@ -1,0 +1,1495 @@
+{
+ "generated_at": "2027-01-02",
+ "total": 3581,
+ "article_pages": 3434,
+ "core_pages": [
+  {
+   "rel": "",
+   "lang": "zh",
+   "title": "远供电源柜_户外远供电源柜_终端智能电源转换柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/",
+   "lang": "zh",
+   "title": "远供电源柜_产品中心_户外柜/转换柜/配电柜全系-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/headend/",
+   "lang": "zh",
+   "title": "远供电源发生器柜_局端远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/headend/power-generator.html",
+   "lang": "zh",
+   "title": "远供电源系统电源发生器_远供电源发生器_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/headend/modular-rack.html",
+   "lang": "zh",
+   "title": "模块化远供电源机架_模块化远供电源_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/transmission/",
+   "lang": "zh",
+   "title": "远供隔离转换柜_户外双规格隔离转换器-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/transmission/isolation-converter.html",
+   "lang": "zh",
+   "title": "隔离电源转换器_隔离电源转换器_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/transmission/outdoor-isolation-converter.html",
+   "lang": "zh",
+   "title": "户外隔离转换器（双规格）_户外隔离转换器_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/terminal/",
+   "lang": "zh",
+   "title": "终端智能电源转换柜_远供末端转换柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/terminal/intelligent-conversion-cabinet.html",
+   "lang": "zh",
+   "title": "终端智能电源转换柜_远距离供电终端转换器_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/terminal/remote-terminal.html",
+   "lang": "zh",
+   "title": "远程供电系统远端机_远距离供电远端机_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/",
+   "lang": "zh",
+   "title": "户外远供电源柜_智能室外/一体化/配电柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/smart-outdoor-cabinet.html",
+   "lang": "zh",
+   "title": "智能室外远供电源柜_智能室外远供电源柜_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/integrated-outdoor-cabinet.html",
+   "lang": "zh",
+   "title": "户外一体化远供电源柜_户外一体化远供电源柜_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/smart-distribution-cabinet.html",
+   "lang": "zh",
+   "title": "综合智能配电远供柜_综合智能配电远供柜_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/cast-aluminum-module.html",
+   "lang": "zh",
+   "title": "铸铝防水远供电源模块_铸铝防水远供电源模块_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/aluminum-module.html",
+   "lang": "zh",
+   "title": "铝壳室外远供电源模块_铝壳室外远供电源模块_远供电源柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/",
+   "lang": "zh",
+   "title": "远供电源柜解决方案_户外成套柜配置-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/highway-etc.html",
+   "lang": "zh",
+   "title": "高速公路 ETC 门架与路侧远供_远供电源柜配置方案-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/tunnel.html",
+   "lang": "zh",
+   "title": "隧道与地下管廊远供_远供电源柜配置方案-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/video-surveillance.html",
+   "lang": "zh",
+   "title": "视频监控前端远供（平安城市/雪亮工程）_远供电源柜配置方案-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/communication-base-station.html",
+   "lang": "zh",
+   "title": "5G 基站与通信点位远供_远供电源柜配置方案-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/port.html",
+   "lang": "zh",
+   "title": "港口码头与堆场远供_远供电源柜配置方案-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/island-border.html",
+   "lang": "zh",
+   "title": "海岛、边海防与偏远站点远供_远供电源柜配置方案-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/guide.html",
+   "lang": "zh",
+   "title": "远供电源柜选型指南_防护温控防腐进出线-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/voltage-drop-calculation.html",
+   "lang": "zh",
+   "title": "远供电源柜容量与压降计算_在线工具-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/dc-vs-ac.html",
+   "lang": "zh",
+   "title": "户外远供电源柜与室内柜对比_防护与成本-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/working-principle.html",
+   "lang": "zh",
+   "title": "远供电源柜组成与工作原理_转换配电保护-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/faq.html",
+   "lang": "zh",
+   "title": "远供电源柜常见问题_防护散热防腐FAQ-能华",
+   "type": ""
+  },
+  {
+   "rel": "cases/",
+   "lang": "zh",
+   "title": "远供电源柜应用案例_高速隧道港口现场-能华",
+   "type": ""
+  },
+  {
+   "rel": "cases/highway-etc.html",
+   "lang": "zh",
+   "title": "高速公路ETC门架远供_远供电源柜应用案例-能华",
+   "type": ""
+  },
+  {
+   "rel": "cases/tunnel.html",
+   "lang": "zh",
+   "title": "隧道远距离供电_远供电源柜应用案例-能华",
+   "type": ""
+  },
+  {
+   "rel": "support/downloads.html",
+   "lang": "zh",
+   "title": "远供电源柜选型手册_柜体图纸下载-能华",
+   "type": ""
+  },
+  {
+   "rel": "support/installation.html",
+   "lang": "zh",
+   "title": "远供电源柜安装与调试指南_基础接地接线-能华",
+   "type": ""
+  },
+  {
+   "rel": "support/inquiry-checklist.html",
+   "lang": "zh",
+   "title": "远供电源柜报价_柜体选型询价清单-能华",
+   "type": ""
+  },
+  {
+   "rel": "about/",
+   "lang": "zh",
+   "title": "关于能华机电_远供电源柜生产厂家-能华",
+   "type": ""
+  },
+  {
+   "rel": "about/factory.html",
+   "lang": "zh",
+   "title": "远供电源柜工厂_钣金装配与出厂测试-能华",
+   "type": ""
+  },
+  {
+   "rel": "about/quality.html",
+   "lang": "zh",
+   "title": "远供电源柜质量体系_防护等级与检验-能华",
+   "type": ""
+  },
+  {
+   "rel": "contact/",
+   "lang": "zh",
+   "title": "联系能华_远供电源柜选型与报价-能华",
+   "type": ""
+  },
+  {
+   "rel": "news/",
+   "lang": "zh",
+   "title": "远供电源柜技术文章_户外柜选型安装资讯-能华",
+   "type": ""
+  },
+  {
+   "rel": "news/page/2/",
+   "lang": "zh",
+   "title": "新闻资讯 第 2 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/3/",
+   "lang": "zh",
+   "title": "新闻资讯 第 3 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/4/",
+   "lang": "zh",
+   "title": "新闻资讯 第 4 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/5/",
+   "lang": "zh",
+   "title": "新闻资讯 第 5 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/6/",
+   "lang": "zh",
+   "title": "新闻资讯 第 6 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/7/",
+   "lang": "zh",
+   "title": "新闻资讯 第 7 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/8/",
+   "lang": "zh",
+   "title": "新闻资讯 第 8 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/9/",
+   "lang": "zh",
+   "title": "新闻资讯 第 9 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/10/",
+   "lang": "zh",
+   "title": "新闻资讯 第 10 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/11/",
+   "lang": "zh",
+   "title": "新闻资讯 第 11 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/12/",
+   "lang": "zh",
+   "title": "新闻资讯 第 12 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/13/",
+   "lang": "zh",
+   "title": "新闻资讯 第 13 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/14/",
+   "lang": "zh",
+   "title": "新闻资讯 第 14 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/15/",
+   "lang": "zh",
+   "title": "新闻资讯 第 15 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/16/",
+   "lang": "zh",
+   "title": "新闻资讯 第 16 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/17/",
+   "lang": "zh",
+   "title": "新闻资讯 第 17 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/18/",
+   "lang": "zh",
+   "title": "新闻资讯 第 18 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/19/",
+   "lang": "zh",
+   "title": "新闻资讯 第 19 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/20/",
+   "lang": "zh",
+   "title": "新闻资讯 第 20 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/21/",
+   "lang": "zh",
+   "title": "新闻资讯 第 21 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/22/",
+   "lang": "zh",
+   "title": "新闻资讯 第 22 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/23/",
+   "lang": "zh",
+   "title": "新闻资讯 第 23 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/24/",
+   "lang": "zh",
+   "title": "新闻资讯 第 24 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/25/",
+   "lang": "zh",
+   "title": "新闻资讯 第 25 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/26/",
+   "lang": "zh",
+   "title": "新闻资讯 第 26 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/27/",
+   "lang": "zh",
+   "title": "新闻资讯 第 27 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/28/",
+   "lang": "zh",
+   "title": "新闻资讯 第 28 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/29/",
+   "lang": "zh",
+   "title": "新闻资讯 第 29 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/30/",
+   "lang": "zh",
+   "title": "新闻资讯 第 30 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/31/",
+   "lang": "zh",
+   "title": "新闻资讯 第 31 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/32/",
+   "lang": "zh",
+   "title": "新闻资讯 第 32 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/33/",
+   "lang": "zh",
+   "title": "新闻资讯 第 33 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/34/",
+   "lang": "zh",
+   "title": "新闻资讯 第 34 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/35/",
+   "lang": "zh",
+   "title": "新闻资讯 第 35 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/36/",
+   "lang": "zh",
+   "title": "新闻资讯 第 36 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/37/",
+   "lang": "zh",
+   "title": "新闻资讯 第 37 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/38/",
+   "lang": "zh",
+   "title": "新闻资讯 第 38 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/39/",
+   "lang": "zh",
+   "title": "新闻资讯 第 39 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/40/",
+   "lang": "zh",
+   "title": "新闻资讯 第 40 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/41/",
+   "lang": "zh",
+   "title": "新闻资讯 第 41 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/42/",
+   "lang": "zh",
+   "title": "新闻资讯 第 42 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/43/",
+   "lang": "zh",
+   "title": "新闻资讯 第 43 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/44/",
+   "lang": "zh",
+   "title": "新闻资讯 第 44 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/45/",
+   "lang": "zh",
+   "title": "新闻资讯 第 45 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/46/",
+   "lang": "zh",
+   "title": "新闻资讯 第 46 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/47/",
+   "lang": "zh",
+   "title": "新闻资讯 第 47 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/48/",
+   "lang": "zh",
+   "title": "新闻资讯 第 48 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/49/",
+   "lang": "zh",
+   "title": "新闻资讯 第 49 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/50/",
+   "lang": "zh",
+   "title": "新闻资讯 第 50 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/51/",
+   "lang": "zh",
+   "title": "新闻资讯 第 51 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/52/",
+   "lang": "zh",
+   "title": "新闻资讯 第 52 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/53/",
+   "lang": "zh",
+   "title": "新闻资讯 第 53 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/54/",
+   "lang": "zh",
+   "title": "新闻资讯 第 54 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/55/",
+   "lang": "zh",
+   "title": "新闻资讯 第 55 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/56/",
+   "lang": "zh",
+   "title": "新闻资讯 第 56 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/57/",
+   "lang": "zh",
+   "title": "新闻资讯 第 57 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/58/",
+   "lang": "zh",
+   "title": "新闻资讯 第 58 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-10/",
+   "lang": "zh",
+   "title": "城市管廊远供电源机柜日常怎么维护？月度与季度巡检清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-09/",
+   "lang": "zh",
+   "title": "工业园区远供转换柜压降怎么算？附计算步骤与算例_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-08/",
+   "lang": "zh",
+   "title": "收费站户外一体化远供电源柜和就近取电有什么区别？初装、电费与_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-07/",
+   "lang": "zh",
+   "title": "景区远供电源柜工作原理是什么？局端到末端全链路讲清_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-06/",
+   "lang": "zh",
+   "title": "机场远供成套柜负载怎么统计？同时率与 20% 余量的取法_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-05/",
+   "lang": "zh",
+   "title": "矿区户外远供电源柜电缆截面怎么选？按距离与电流核算_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-04/",
+   "lang": "zh",
+   "title": "矿区远供配电柜常见故障有哪些？原因与排查顺序_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-03/",
+   "lang": "zh",
+   "title": "通信基站终端智能电源转换柜怎么选型？关键参数与配置要点_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-02/",
+   "lang": "zh",
+   "title": "隧道户外远供机柜有哪些型号？按功率与距离选型_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-01/",
+   "lang": "zh",
+   "title": "高速公路智能室外远供电源柜招标参数怎么写？关键技术指标清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-10/",
+   "lang": "zh",
+   "title": "城市管廊户外远供机柜厂家怎么选？资质、案例与交付核验清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-09/",
+   "lang": "zh",
+   "title": "收费站远供转换柜怎么调试？送电前检查与调试步骤_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-08/",
+   "lang": "zh",
+   "title": "景区终端智能电源转换柜安装要注意什么？施工与验收要点_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-07/",
+   "lang": "zh",
+   "title": "机场远供电源柜怎么远程监控？RS485、告警与远程重启_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-06/",
+   "lang": "zh",
+   "title": "港口码头户外一体化远供电源柜询价要提供哪些参数？6 项资料清_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-05/",
+   "lang": "zh",
+   "title": "矿区智能室外远供电源柜多少钱一套？报价构成与配置清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-04/",
+   "lang": "zh",
+   "title": "视频监控户外远供电源柜日常怎么维护？月度与季度巡检清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-03/",
+   "lang": "zh",
+   "title": "通信基站远供电源机柜后期怎么扩容？主干线与回路预留要点_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-02/",
+   "lang": "zh",
+   "title": "通信基站远供配电柜工作原理是什么？局端到末端全链路讲清_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-01/",
+   "lang": "zh",
+   "title": "高速公路远供成套柜常见故障有哪些？原因与排查顺序_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-10/",
+   "lang": "zh",
+   "title": "远供设备高低温运行：询价要提供哪些参数？6项资料清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-09/",
+   "lang": "zh",
+   "title": "远供系统防雷接地：怎么远程监控？RS485、告警与重启配置_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-08/",
+   "lang": "zh",
+   "title": "直流远供系统故障排查：后期要扩容，主干线和回路怎么预留？_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-07/",
+   "lang": "zh",
+   "title": "直流远供电源如何接线：拓扑怎么布？点对点、集中供多点与分段比_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-06/",
+   "lang": "zh",
+   "title": "远供回路划分：防雷接地怎么做？SPD分级与IP等级选择_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-05/",
+   "lang": "zh",
+   "title": "远供电源容量计算：末端48V/220V怎么匹配？最低输入电压_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-04/",
+   "lang": "zh",
+   "title": "直流远供电源供电距离要求：电缆截面怎么选？9km回路核算示例_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-03/",
+   "lang": "zh",
+   "title": "直流远供系统组成：局端容量选多大？并机与N+1配置说明_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-02/",
+   "lang": "zh",
+   "title": "局端和远端区别：负载怎么统计？同时率与20%余量的取法_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-01/",
+   "lang": "zh",
+   "title": "高压直流远供：压降怎么算？以6km、2.5kW为例_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-10/",
+   "lang": "zh",
+   "title": "直流远供电源如何接线：询价要提供哪些参数？6项资料清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-09/",
+   "lang": "zh",
+   "title": "远供回路划分：怎么远程监控？RS485、告警与重启配置_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-08/",
+   "lang": "zh",
+   "title": "远供电源容量计算：后期要扩容，主干线和回路怎么预留？_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-07/",
+   "lang": "zh",
+   "title": "直流远供电源供电距离要求：拓扑怎么布？点对点、集中供多点与分_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-06/",
+   "lang": "zh",
+   "title": "直流远供系统组成：防雷接地怎么做？SPD分级与IP等级选择_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-05/",
+   "lang": "zh",
+   "title": "局端和远端区别：末端48V/220V怎么匹配？最低输入电压核_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-04/",
+   "lang": "zh",
+   "title": "高压直流远供：电缆截面怎么选？8km回路核算示例_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-03/",
+   "lang": "zh",
+   "title": "不锈钢户外柜：局端容量选多大？并机与N+1配置说明_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-02/",
+   "lang": "zh",
+   "title": "远供电源柜定制：负载怎么统计？同时率与20%余量的取法_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-01/",
+   "lang": "zh",
+   "title": "远供电源柜防腐：压降怎么算？以10km、3.25kW为例_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-10/",
+   "lang": "zh",
+   "title": "直流远供电源供电距离要求：询价要提供哪些参数？6项资料清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-09/",
+   "lang": "zh",
+   "title": "直流远供系统组成：怎么远程监控？RS485、告警与重启配置_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-08/",
+   "lang": "zh",
+   "title": "局端和远端区别：后期要扩容，主干线和回路怎么预留？_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-07/",
+   "lang": "zh",
+   "title": "高压直流远供：拓扑怎么布？点对点、集中供多点与分段比较_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-06/",
+   "lang": "zh",
+   "title": "不锈钢户外柜：防雷接地怎么做？SPD分级与IP等级选择_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-05/",
+   "lang": "zh",
+   "title": "远供电源柜定制：末端48V/220V怎么匹配？最低输入电压核_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-04/",
+   "lang": "zh",
+   "title": "远供电源柜防腐：电缆截面怎么选？7km回路核算示例_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-03/",
+   "lang": "zh",
+   "title": "综合智能配电远供柜：局端容量选多大？并机与N+1配置说明_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-02/",
+   "lang": "zh",
+   "title": "智能室外远供电源柜：负载怎么统计？同时率与20%余量的取法_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-01/",
+   "lang": "zh",
+   "title": "户外一体化远供电源柜：压降怎么算？以9km、2.75kW为例_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-10/",
+   "lang": "zh",
+   "title": "高压直流远供：询价要提供哪些参数？6项资料清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-09/",
+   "lang": "zh",
+   "title": "不锈钢户外柜：怎么远程监控？RS485、告警与重启配置_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-08/",
+   "lang": "zh",
+   "title": "远供电源柜定制：后期要扩容，主干线和回路怎么预留？_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-07/",
+   "lang": "zh",
+   "title": "远供电源柜防腐：拓扑怎么布？点对点、集中供多点与分段比较_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-06/",
+   "lang": "zh",
+   "title": "综合智能配电远供柜：防雷接地怎么做？SPD分级与IP等级选择_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-05/",
+   "lang": "zh",
+   "title": "智能室外远供电源柜：末端48V/220V怎么匹配？最低输入电_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-04/",
+   "lang": "zh",
+   "title": "户外一体化远供电源柜：电缆截面怎么选？6km回路核算示例_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-03/",
+   "lang": "zh",
+   "title": "远供隔离转换柜：局端容量选多大？并机与N+1配置说明_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-02/",
+   "lang": "zh",
+   "title": "终端智能电源转换柜：负载怎么统计？同时率与20%余量的取法_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-01/",
+   "lang": "zh",
+   "title": "户外远供电源柜：压降怎么算？以8km、3.5kW为例_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-10/",
+   "lang": "zh",
+   "title": "远供电源柜防腐：询价要提供哪些参数？6项资料清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-09/",
+   "lang": "zh",
+   "title": "综合智能配电远供柜：怎么远程监控？RS485、告警与重启配置_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-08/",
+   "lang": "zh",
+   "title": "智能室外远供电源柜：后期要扩容，主干线和回路怎么预留？_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-07/",
+   "lang": "zh",
+   "title": "户外一体化远供电源柜：拓扑怎么布？点对点、集中供多点与分段比_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-06/",
+   "lang": "zh",
+   "title": "远供隔离转换柜：防雷接地怎么做？SPD分级与IP等级选择_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-05/",
+   "lang": "zh",
+   "title": "终端智能电源转换柜：末端48V/220V怎么匹配？最低输入电_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-04/",
+   "lang": "zh",
+   "title": "户外远供电源柜：电缆截面怎么选？10km回路核算示例_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-03/",
+   "lang": "zh",
+   "title": "远供电源柜：局端容量选多大？并机与N+1配置说明_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-02/",
+   "lang": "zh",
+   "title": "远供电源非标定制：负载怎么统计？同时率与20%余量的取法_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-01/",
+   "lang": "zh",
+   "title": "远供电源验厂：压降怎么算？以7km、3.0kW为例_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/e08/",
+   "lang": "zh",
+   "title": "远供电源非标定制：非标远供电源柜定制流程：从需求到交付_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/e05/",
+   "lang": "zh",
+   "title": "远供电源验厂：远供设备怎么验厂？工厂审查清单_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/e04/",
+   "lang": "zh",
+   "title": "直流远供设备采购清单与招标技术要求模板_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/e03/",
+   "lang": "zh",
+   "title": "直流远供电源价格：直流远供设备价格由什么决定？一份报价的构成_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/e01/",
+   "lang": "zh",
+   "title": "直流远供电源厂家怎么选？6 个维度逐项核对_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/d09/",
+   "lang": "zh",
+   "title": "海岛远距离供电：海岛与边海防远供：耐盐雾与少维护设计_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/d06/",
+   "lang": "zh",
+   "title": "港口远距离供电：港口码头堆场远供：盐雾环境选型要点_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/d03/",
+   "lang": "zh",
+   "title": "监控远距离供电：视频监控点位远距离供电方案（含 48V 选型_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/d02/",
+   "lang": "zh",
+   "title": "隧道远距离供电怎么做？洞口升压 + 洞内分段降压_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/d01/",
+   "lang": "zh",
+   "title": "ETC远距离供电：高速公路 ETC 门架为什么适合用远供？_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/c10/",
+   "lang": "zh",
+   "title": "远供系统巡检：远供系统日常巡检清单（月度/季度/年度）_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/c08/",
+   "lang": "zh",
+   "title": "远供设备高低温运行：远供设备高温与冬季运行注意事项_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/c05/",
+   "lang": "zh",
+   "title": "远供系统防雷接地怎么做？等电位、SPD 与接地电阻_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/c03/",
+   "lang": "zh",
+   "title": "直流远供系统故障排查手册：12 类故障树_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/c02/",
+   "lang": "zh",
+   "title": "直流远供电源如何接线：直流远供设备怎么接线？局端、远端、接地_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/b10/",
+   "lang": "zh",
+   "title": "远供回路划分：多路负载怎么分回路？路段、分区与防火分区划分方_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/b09/",
+   "lang": "zh",
+   "title": "远供电源容量计算：远供电源容量怎么算？负载功率、同时率与扩容_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/b08/",
+   "lang": "zh",
+   "title": "直流远供电源供电距离要求：直流远供电源供电距离与功率对照表（_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/a09/",
+   "lang": "zh",
+   "title": "直流远供系统组成：直流远供系统由哪些设备组成？附完整设备清单_远供电源柜_能",
+   "type": ""
+  },
+  {
+   "rel": "news/a08/",
+   "lang": "zh",
+   "title": "局端和远端区别：局端和远端是什么意思？一张图看懂两者差别_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/a06/",
+   "lang": "zh",
+   "title": "高压直流远供是什么意思？常见电压等级与安全要求_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/g10/",
+   "lang": "zh",
+   "title": "不锈钢户外柜和冷轧钢喷塑柜怎么选？_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/g09/",
+   "lang": "zh",
+   "title": "远供电源柜定制：远供电源柜非标定制要提供哪些图纸与参数_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/g08/",
+   "lang": "zh",
+   "title": "远供电源柜防腐：远供电源柜盐雾防腐：海边项目选材与表面处理_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/g07/",
+   "lang": "zh",
+   "title": "综合智能配电远供柜的回路设计与计量_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/g06/",
+   "lang": "zh",
+   "title": "智能室外远供电源柜的防雷接地怎么做_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/g05/",
+   "lang": "zh",
+   "title": "户外一体化远供电源柜怎么散热？风扇、空调与自然冷却_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/g04/",
+   "lang": "zh",
+   "title": "远供隔离转换柜与隔离电源转换器的区别_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/g03/",
+   "lang": "zh",
+   "title": "终端智能电源转换柜的功能与选型要点_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/g02/",
+   "lang": "zh",
+   "title": "户外远供电源柜怎么选？IP 等级、温控与防腐_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/g01/",
+   "lang": "zh",
+   "title": "远供电源柜是什么？户外柜、转换柜、配电柜与模块的区别_远供电源柜_能华",
+   "type": ""
+  },
+  {
+   "rel": "en/",
+   "lang": "en",
+   "title": "Remote Power Cabinets | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/",
+   "lang": "en",
+   "title": "Remote Power Cabinets Products | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/headend/",
+   "lang": "en",
+   "title": "Head-end Generation | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/headend/power-generator.html",
+   "lang": "en",
+   "title": "Remote Feeding Power Generator ZGY-SG | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/headend/modular-rack.html",
+   "lang": "en",
+   "title": "Modular Remote Power Rack ZGY-RM | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/transmission/",
+   "lang": "en",
+   "title": "Line Transmission & Isolation | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/transmission/isolation-converter.html",
+   "lang": "en",
+   "title": "Isolation Power Converter ZGY-IT | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/transmission/outdoor-isolation-converter.html",
+   "lang": "en",
+   "title": "Outdoor Isolation Converter (Dual Enclosure) ZGY-ITB | NH",
+   "type": ""
+  },
+  {
+   "rel": "en/products/terminal/",
+   "lang": "en",
+   "title": "Terminal Conversion & Distribution | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/terminal/intelligent-conversion-cabinet.html",
+   "lang": "en",
+   "title": "Intelligent Terminal Power Conversion Cabinet ZGY-ATS | NH",
+   "type": ""
+  },
+  {
+   "rel": "en/products/terminal/remote-terminal.html",
+   "lang": "en",
+   "title": "Remote Feeding System Terminal ZGY-RT | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/",
+   "lang": "en",
+   "title": "Outdoor Cabinets & Power Modules | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/smart-outdoor-cabinet.html",
+   "lang": "en",
+   "title": "Smart Outdoor Remote Power Cabinet ZGY-OC | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/integrated-outdoor-cabinet.html",
+   "lang": "en",
+   "title": "Integrated Outdoor Remote Power Cabinet ZGY-OI | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/smart-distribution-cabinet.html",
+   "lang": "en",
+   "title": "Integrated Intelligent Distribution & Remote Power Cabinet",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/cast-aluminum-module.html",
+   "lang": "en",
+   "title": "Cast-aluminium Waterproof Remote Power Module ZGY-M | NH",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/aluminum-module.html",
+   "lang": "en",
+   "title": "Aluminium-housing Outdoor Remote Power Module ZGY-ML | NH",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/",
+   "lang": "en",
+   "title": "Remote Power Cabinets Solutions by Application | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/highway-etc.html",
+   "lang": "en",
+   "title": "Expressway ETC Gantry & Roadside Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/tunnel.html",
+   "lang": "en",
+   "title": "Tunnel & Utility Gallery Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/video-surveillance.html",
+   "lang": "en",
+   "title": "Video Surveillance Front-end Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/communication-base-station.html",
+   "lang": "en",
+   "title": "5G Base Station & Telecom Site Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/port.html",
+   "lang": "en",
+   "title": "Port, Terminal & Yard Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/island-border.html",
+   "lang": "en",
+   "title": "Island, Border & Off-grid Site Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/guide.html",
+   "lang": "en",
+   "title": "Remote Power Cabinets Sizing Guide | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/voltage-drop-calculation.html",
+   "lang": "en",
+   "title": "Remote Power Voltage Drop Calculator | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/dc-vs-ac.html",
+   "lang": "en",
+   "title": "DC Remote Power vs AC Remote Power vs Local Supply | NH",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/working-principle.html",
+   "lang": "en",
+   "title": "How DC Remote Power Works – System Principle | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/faq.html",
+   "lang": "en",
+   "title": "Remote Power Cabinets FAQ | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/cases/",
+   "lang": "en",
+   "title": "Remote Power Cabinets Project Reference Templates | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/cases/highway-etc.html",
+   "lang": "en",
+   "title": "Remote Power Cabinets Case Reference: Expressway ETC Gantry",
+   "type": ""
+  },
+  {
+   "rel": "en/cases/tunnel.html",
+   "lang": "en",
+   "title": "Remote Power Cabinets Case Reference: Highway Tunnel Remote",
+   "type": ""
+  },
+  {
+   "rel": "en/support/downloads.html",
+   "lang": "en",
+   "title": "Remote Power Cabinets Technical Downloads | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/support/installation.html",
+   "lang": "en",
+   "title": "Remote Power Cabinets Installation & Commissioning Guide",
+   "type": ""
+  },
+  {
+   "rel": "en/support/inquiry-checklist.html",
+   "lang": "en",
+   "title": "Request a Remote Power Cabinets Quote | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/about/",
+   "lang": "en",
+   "title": "About NH POWER | Jinan Nenghua",
+   "type": ""
+  },
+  {
+   "rel": "en/about/factory.html",
+   "lang": "en",
+   "title": "NH POWER Factory | Remote Power Cabinets",
+   "type": ""
+  },
+  {
+   "rel": "en/about/quality.html",
+   "lang": "en",
+   "title": "Quality Control & Testing | NH POWER Remote Power Cabinets",
+   "type": ""
+  },
+  {
+   "rel": "en/contact/",
+   "lang": "en",
+   "title": "Contact NH POWER – Remote Power Cabinets Engineering & Sales",
+   "type": ""
+  },
+  {
+   "rel": "en/news/",
+   "lang": "en",
+   "title": "Remote Power Cabinets News & Technical Insights | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/voltage-drop/",
+   "lang": "en",
+   "title": "How to calculate voltage drop on a 400–1500 V | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/rfq-checklist/",
+   "lang": "en",
+   "title": "Five inputs every remote power RFQ should | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/dc-vs-local-ac/",
+   "lang": "en",
+   "title": "DC remote power vs local AC connections for | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/ip65-vs-ip67/",
+   "lang": "en",
+   "title": "IP65 vs IP67: choosing outdoor enclosures and | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/spd-and-earthing/",
+   "lang": "en",
+   "title": "Designing surge protection and earthing for | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/commissioning/",
+   "lang": "en",
+   "title": "A practical checklist for remote power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "privacy/",
+   "lang": "zh",
+   "title": "隐私政策_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "en/privacy/",
+   "lang": "en",
+   "title": "Privacy Policy | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "sitemap/",
+   "lang": "zh",
+   "title": "网站地图_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "en/sitemap/",
+   "lang": "en",
+   "title": "Remote Power Cabinets Site Map – All Pages | NH POWER",
+   "type": ""
+  }
+ ]
+}

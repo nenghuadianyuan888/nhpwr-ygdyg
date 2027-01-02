@@ -1,0 +1,42 @@
+{
+ "site": "Remote Power Cabinets & Outdoor Enclosures",
+ "generated_at": "2027-01-02",
+ "faq": {
+  "zh": [
+   {
+    "q": "远供电源柜有哪些类型？",
+    "a": "常见有智能室外远供电源柜、户外一体化远供电源柜、综合智能配电远供柜、终端智能电源转换柜，以及户外双规格隔离转换器和 IP67 防水电源模块。"
+   },
+   {
+    "q": "户外远供电源柜防护等级怎么选？",
+    "a": "柜体通常 IP65 防喷水，模块可选 IP67 防短时浸水；海边、隧道洞口和沙尘环境还需考虑防腐、防凝露与温控。"
+   },
+   {
+    "q": "远供电源柜需要配空调吗？",
+    "a": "不一定。低损耗自然冷却加合理风道可满足多数场景；环境温度高、密闭安装或大功率集中时再选风扇或空调。"
+   },
+   {
+    "q": "远供电源柜可以非标定制吗？",
+    "a": "可以。按安装方式（落地、壁挂、抱杆）、进出线方向、回路数量、温控方式、盐雾等级与监控接口定制，提供柜体图纸与出厂测试报告。"
+   }
+  ],
+  "en": [
+   {
+    "q": "What types of remote power cabinets are available?",
+    "a": "Intelligent outdoor power cabinets, integrated outdoor cabinets, smart distribution cabinets, terminal intelligent conversion cabinets, dual-spec outdoor isolation converters and IP67 waterproof power modules."
+   },
+   {
+    "q": "Which IP rating should an outdoor cabinet use?",
+    "a": "Cabinets are typically IP65 for water jets; modules can be IP67 for short-term immersion. Coastal, tunnel-portal and dusty sites also need corrosion protection, anti-condensation and thermal control."
+   },
+   {
+    "q": "Does an outdoor remote power cabinet need an air conditioner?",
+    "a": "Not always. Low-loss natural cooling with a proper air path suits most sites; choose fan or air-conditioning for high ambient temperature, sealed installation or concentrated high power."
+   },
+   {
+    "q": "Can remote power cabinets be customized?",
+    "a": "Yes. Mounting (floor, wall, pole), cable entry, number of circuits, thermal control, salt-spray grade and monitoring interfaces can be customized, with cabinet drawings and factory test reports."
+   }
+  ]
+ }
+}
